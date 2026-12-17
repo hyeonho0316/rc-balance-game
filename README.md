@@ -4,7 +4,7 @@ A dorm life type test for KENTECH RC (dormitory) students.
 
 Users answer 12 balance game questions. The site then shows a four letter type code, like MBTI, that describes their dorm life style. It also suggests a roommate type that fits well and a roommate type that needs more talking.
 
-Deployment URL: (will be added after deployment)
+Deployment URL: https://rc-balance-game.vercel.app
 
 ## Type code
 
