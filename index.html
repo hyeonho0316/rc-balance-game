@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RC Balance Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo" data-go="home">RC Balance Game</div>
+    <nav>
+      <button class="nav-link active" data-go="home">홈</button>
+      <button class="nav-link" data-go="game">게임</button>
+      <button class="nav-link" data-go="types">유형 도감</button>
+      <button class="nav-link" data-go="about">소개</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="page active">
+      <p class="eyebrow">KENTECH RC 생활 유형 테스트</p>
+      <h1>나는 어떤 기숙사 생활러일까?</h1>
+      <p class="lead">12개의 밸런스 게임 질문에 답하면 네 글자 코드로 나의 기숙사 생활 유형과 잘 맞는 룸메이트 유형을 알려 드려요.</p>
+
+      <div class="axis-grid">
+        <div class="axis-card"><span class="letters">E / I</span><span>외향형 / 내향형</span></div>
+        <div class="axis-card"><span class="letters">M / N</span><span>Morning bird / Night owl</span></div>
+        <div class="axis-card"><span class="letters">T / R</span><span>Tidy 정리파 / Relaxed 자유파</span></div>
+        <div class="axis-card"><span class="letters">D / C</span><span>Delivery 배달파 / Cafeteria 학식파</span></div>
+      </div>
+
+      <button class="btn primary big" id="start-btn">게임 시작하기</button>
+      <p class="last-result" id="last-result"></p>
+    </section>
+
+    <section id="game" class="page">
+      <div class="progress-wrap">
+        <div class="progress-text"><span id="q-number">1</span> / 12</div>
+        <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+      </div>
+      <h2 class="question" id="question-text"></h2>
+      <div class="choices">
+        <button class="choice" id="choice-a"></button>
+        <div class="vs">VS</div>
+        <button class="choice" id="choice-b"></button>
+      </div>
+      <button class="btn ghost" id="back-btn">이전 질문</button>
+    </section>
+
+    <section id="result" class="page">
+      <p class="eyebrow">나의 기숙사 생활 유형</p>
+      <div class="type-code" id="result-code"></div>
+      <h2 id="result-name"></h2>
+      <p class="lead" id="result-tagline"></p>
+
+      <div class="bars" id="result-bars"></div>
+      <ul class="traits" id="result-traits"></ul>
+
+      <div class="match-grid">
+        <div class="match-card good">
+          <h3>잘 맞는 룸메이트</h3>
+          <div class="match-code" id="good-code"></div>
+          <p id="good-reason"></p>
+        </div>
+        <div class="match-card bad">
+          <h3>조율이 필요한 룸메이트</h3>
+          <div class="match-code" id="bad-code"></div>
+          <p id="bad-reason"></p>
+        </div>
+      </div>
+
+      <div class="button-row">
+        <button class="btn primary" id="copy-btn">결과 링크 복사</button>
+        <button class="btn" id="retry-btn">다시 하기</button>
+        <button class="btn" data-go="types">다른 유형 보기</button>
+      </div>
+      <p class="copy-msg" id="copy-msg"></p>
+    </section>
+
+    <section id="types" class="page">
+      <h2>유형 도감</h2>
+      <p class="lead">글자를 눌러 원하는 유형만 골라 볼 수 있어요.</p>
+      <div class="filter-row" id="filter-row"></div>
+      <div class="type-grid" id="type-grid"></div>
+    </section>
+
+    <section id="about" class="page">
+      <h2>소개</h2>
+      <p>RC Balance Game은 KENTECH RC(기숙사)에 사는 학생들을 위한 가벼운 생활 유형 테스트입니다.</p>
+      <p>룸메이트와 생활 습관이 달라 불편했던 경험을 재미있게 이야기할 수 있도록 만들었습니다. 내 유형과 룸메이트 유형을 비교해 보고, 서로 맞춰 갈 부분을 미리 이야기해 보세요.</p>
+      <h3>네 가지 기준</h3>
+      <ul>
+        <li>E / I : 사람들과 어울리며 에너지를 얻는지, 혼자 쉬며 에너지를 얻는지</li>
+        <li>M / N : 아침에 활발한지, 밤에 활발한지</li>
+        <li>T / R : 방을 늘 정리하는지, 편하게 두는지</li>
+        <li>D / C : 배달 음식을 자주 먹는지, 학식을 자주 먹는지</li>
+      </ul>
+      <p class="note">이 테스트는 재미를 위한 것이며 심리 검사가 아닙니다. 결과는 이 브라우저에만 저장되고 서버로 보내지지 않습니다.</p>
+    </section>
+  </main>
+
+  <footer>Data Literacy Foundations Assignment 4 · Kim Hyeonho</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
